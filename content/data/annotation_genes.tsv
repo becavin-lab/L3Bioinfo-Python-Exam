@@ -1,0 +1,14 @@
+Gene	Chromosome	Type	Expr_normal	Expr_tumeur
+TP53	17	Suppresseur de tumeur	12.4	4.1
+BRCA1	17	Suppresseur de tumeur	8.2	3.5
+BRCA2	13	Suppresseur de tumeur	6.5	5.9
+CDKN2A	9	Suppresseur de tumeur	3.1	0.8
+PTEN	10	Suppresseur de tumeur	10.3	4.6
+RB1	13	Suppresseur de tumeur	7.8	7.2
+APC	5	Suppresseur de tumeur	5.6	2.4
+MYC	8	Oncogène	9.5	31.2
+EGFR	7	Oncogène	6.1	18.7
+KRAS	12	Oncogène	11.2	14.5
+ERBB2	17	Oncogène	4.3	21.6
+GAPDH	12	Ménage	52.1	50.7
+ACTB	7	Ménage	61.4	63.0
